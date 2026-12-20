@@ -1,0 +1,26 @@
+# 隐私保护：绝不上传本地登记的娃娃参考图与档案
+dolls_data/
+
+# 本地虚拟环境与缓存
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 本地模型权重（请运行 download_models.py 自行拉取）
+models/*.pt
+models/*.onnx
+models/*.xml
+!models/.gitkeep
+
+# 本地运行生成的音效文件
+assets_sfx/
+*.wav
+
+# 常见临时/编辑器文件
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
